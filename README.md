@@ -39,6 +39,7 @@ My LeetCode solutions in Java with daily updates.
 | [0434-number-of-segments-in-a-string](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/0434-number-of-segments-in-a-string) |
 | [1528-shuffle-string](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/1528-shuffle-string) |
 | [2942-find-words-containing-character](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/2942-find-words-containing-character) |
+| [3894-traffic-signal-color](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -65,6 +66,7 @@ My LeetCode solutions in Java with daily updates.
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3870-count-commas-in-range) |
+| [3894-traffic-signal-color](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 | [3895-count-digit-appearances](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3895-count-digit-appearances) |
 | [3918-sum-of-primes-between-number-and-its-reverse](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3918-sum-of-primes-between-number-and-its-reverse) |
 ## Binary Search
@@ -123,6 +125,7 @@ My LeetCode solutions in Java with daily updates.
 | ------- |
 | [2180-count-integers-with-even-digit-sum](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/2180-count-integers-with-even-digit-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3894-traffic-signal-color](https://github.com/himanshuprajapati6085/leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
